@@ -14,6 +14,14 @@ noceは、政府統計の総合窓口「e-Stat」で公開されている統計�
 |noce_download_excel_files()|上記のデータを含むエクセルファイルをe-statからダウンロードする関数|
 |jyutaku_kosuu|住宅着工統計、表番号１５のうち、新設、戸数に関するデータのデータセット|
 
+## データセットjyutaku_kosuu
+
+jyutaku_kosuuは、e-statで公開されるデータの中の
+[建築着工統計調査/住宅着工統計](https://www.e-stat.go.jp/stat-search/database?page=1&layout=datalist&toukei=00600120&tstat=000001016966&cycle=1&statdisp_id=0003114535&tclass1val=0)
+で説明されるデータを取得して、Rに読み込んで加工したものです。
+元データの詳しい内容は、上記ページを参照してください。
+
+
 ## その他
 
 e-statでは、各統計データをapiを通じたデータベースで閲覧できるようになっています。
